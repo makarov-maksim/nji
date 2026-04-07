@@ -1,0 +1,24 @@
+# Binaries
+nji
+server
+*.exe
+
+# Build output
+dist/
+web/dist/
+
+# Environment
+.env
+*.env.local
+deploy/.env
+
+# Docker overrides (production configs)
+deploy/docker-compose.yml
+deploy/traefik/traefik.yml
+
+# Go test cache
+*.test
+
+# Node
+node_modules/
+web/node_modules/

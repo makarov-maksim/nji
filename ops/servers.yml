@@ -1,0 +1,16 @@
+# Конфигурация серверов NJI
+# Используется ops-агентом для подключения и управления
+
+production:
+  host: "213.165.209.49"
+  user: "next"
+  port: 22
+  install_dir: "/opt/nji"
+  domain: "lp.ag-media.ru"
+
+# staging:
+#   host: ""
+#   user: "root"
+#   port: 22
+#   install_dir: "/opt/nji"
+#   domain: ""
